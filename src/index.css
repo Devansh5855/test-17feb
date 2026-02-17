@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+.main{
+  padding: 0px 80px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: darkgreen;
+}
+
+.btn {
+    padding: 12px 28px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    background-color: darkgreen;
+    color: white;
+}
+
+.links a{
+    margin: 0 18px;
+    color: black;
+    font-weight: 600;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+
+.heading {
+    font-weight: 700;
+    margin: 2rem 0;
+    font-size: 20px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.btn-2 {
+    padding: 12px 28px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    background-color: transparent;
+    color: black;
+}
+
+.desc{
+  font-size: 18px;
+  word-spacing: 15px;
+  font-weight: 400;
+  color:grey
+
+}
+
+
